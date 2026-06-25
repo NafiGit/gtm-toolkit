@@ -1,0 +1,30 @@
+{
+  "name": "google-reviews-toolkit",
+  "version": "1.0.0",
+  "description": "Scrape all Google reviews for any business and run aspect-based sentiment analysis with competitive benchmarking.",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "google-reviews",
+    "scraper",
+    "playwright",
+    "sentiment-analysis",
+    "absa",
+    "reviews",
+    "competitive-analysis"
+  ],
+  "scripts": {
+    "login": "node src/login.js",
+    "scrape": "node src/scrape-reviews.js",
+    "absa": "node src/analyze-absa.js",
+    "dashboard": "node src/dashboard.js"
+  },
+  "dependencies": {
+    "playwright": "^1.40.0",
+    "playwright-extra": "^4.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

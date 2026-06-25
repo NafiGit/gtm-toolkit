@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Browser session — NEVER commit (contains your signed-in Google cookies)
+chrome-profile/
+
+# Scraped data & generated outputs
+reviews-*.json
+reviews-*.csv
+competitors*.json
+competitors*.csv
+comp-reviews/
+absa.json
+absa.md
+insights.json
+*.html
+out/
+*.png
+*.gif
+*.mp4
+
+# OS / editor
+.DS_Store
+*.log
+.env
+.vscode/
+.idea/
