@@ -1,6 +1,6 @@
-# Google Reviews Toolkit
+# GTM Toolkit
 
-Scrape **all** Google reviews for any business and run **aspect-based sentiment analysis** with optional competitive benchmarking — driven by a real, signed-in Chrome session for reliability.
+**Go-to-market intelligence from public reviews.** Scrape **all** Google reviews for any business, run **aspect-based sentiment analysis**, and **benchmark against competitors** to find where you win, where you lose, and what customers actually care about — driven by a real, signed-in Chrome session for reliability.
 
 Reviews are read from the **Google Search knowledge-panel "View all Google reviews" modal**, which is more complete than the Maps place page (some Maps pages show zero reviews even for businesses with hundreds).
 
@@ -13,8 +13,8 @@ Reviews are read from the **Google Search knowledge-panel "View all Google revie
 
 ## Install
 ```bash
-git clone https://github.com/<you>/google-reviews-toolkit.git
-cd google-reviews-toolkit
+git clone https://github.com/NafiGit/gtm-toolkit.git
+cd gtm-toolkit
 npm install
 npx playwright install chromium
 ```

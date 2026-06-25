@@ -1,7 +1,7 @@
 {
-  "name": "google-reviews-toolkit",
+  "name": "gtm-toolkit",
   "version": "1.0.0",
-  "description": "Scrape all Google reviews for any business and run aspect-based sentiment analysis with competitive benchmarking.",
+  "description": "Go-to-market intelligence toolkit: scrape Google reviews for any business, run aspect-based sentiment analysis, and benchmark against competitors.",
   "type": "module",
   "license": "MIT",
   "keywords": [
